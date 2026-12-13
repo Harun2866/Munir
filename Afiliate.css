@@ -298,3 +298,29 @@ footer p {
     }
 
 }
+/* Product Filter Button */
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background: #1d4ed8;
+}
+
+.filter-btn.active {
+    background: #0f172a;
+}
