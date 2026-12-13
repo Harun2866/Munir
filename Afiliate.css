@@ -401,3 +401,30 @@ footer p {
     line-height: 1.8;
     margin-bottom: 15px;
 }
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #62c8ff;
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-top: 20px;
+}
