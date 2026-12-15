@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://harun2866.github.io/Munir/sitemap.xml
