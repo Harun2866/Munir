@@ -428,3 +428,17 @@ footer p {
     color: #cbd5e1;
     margin-top: 20px;
 }
+.buy-btn {
+    display: inline-block;
+    background: #ff9900;
+    color: #111;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.buy-btn:hover {
+    background: #e68a00;
+}
